@@ -2,6 +2,10 @@
 
 OneRobot Physical AI 的三天理论课从一个问题出发：Microduck 如何学会走路？
 
+**[下载三天合辑（PowerPoint，56 页）](https://github.com/OneRobotAI/Microduck_course/raw/refs/heads/main/Microduck_RL_Day1-3.pptx)**
+
+课件包含可编辑正文、课堂讨论题和讲师备注。建议使用 PowerPoint 的演示者视图查看讲解提示。
+
 | 课程 | 页码 | 学习内容 |
 | --- | --- | --- |
 | 第一天 | 1–21 | 机器人关节与传感器、61 维观测和 14 维动作、回报与价值函数 |
